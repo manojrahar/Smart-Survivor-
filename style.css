@@ -1,0 +1,35 @@
+body {
+  text-align: center;
+  font-family: Arial;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  grid-template-rows: repeat(10, 40px);
+  gap: 2px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  background-color: #eee;
+}
+
+.player {
+  background-color: blue;
+}
+
+.enemy {
+  background-color: red;
+}
+
+.obstacle {
+  background-color: black;
+}
+
+.hidden {
+  display: none;
+}
